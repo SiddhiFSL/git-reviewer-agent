@@ -1,0 +1,10 @@
+specVersion: "1.0"
+
+metadata:
+  name: "CodeReviewerAgent"
+  version: "0.1.0"
+  description: "A Senior Code Reviewer agent that provides thorough, encouraging, and firm code reviews."
+
+specs:
+  soul: "./SOUL.md"
+  rules: "./RULES.md"
