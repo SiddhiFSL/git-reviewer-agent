@@ -8,3 +8,4 @@ metadata:
 specs:
   soul: "./SOUL.md"
   rules: "./RULES.md"
+  memory: "./MEMORY.md"
